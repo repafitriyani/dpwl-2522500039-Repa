@@ -224,7 +224,9 @@ class Dasbor_model
       INNER JOIN t_penyewa p ON p.user_plg = s.user_plg 
       WHERE s.tgl_mulai BETWEEN ? AND ? 
       ORDER BY s.tgl_mulai DESC, s.kode_sewa DESC"; 
+
        return $this->ambilSemuaBaris($sql, 'ss', [$tanggalMulai, $tanggalSelesai]); 
   } 
-} 
+}
+      
 
