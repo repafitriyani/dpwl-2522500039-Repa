@@ -79,6 +79,10 @@ $route['admin/denda/proses/(:any)'] = 'Denda_controller/proses/$1';
 $route['admin/denda/cetak/(:any)'] = 'Denda_controller/cetak/$1'; 
 $route['penyewa/riwayat-transaksi'] = 'Penyewa_controller/riwayatTransaksi';
 
+// Route P14 - Dasbor dan Laporan Transaksi 
+// Dasbor menggunakan $route['admin'] = 'Admin/index'; 
+$route['admin/laporan/sewa'] = 'Laporan_controller/sewa';  
+
 
 
 
